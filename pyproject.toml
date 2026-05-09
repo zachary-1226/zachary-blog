@@ -1,0 +1,13 @@
+[project]
+name = "zachary-blog"
+version = "1.0.0"
+description = "A personal lightweight blog site built with Django."
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "django>=6.0.5"
+]
+
+[scripts]
+start = "python run_blog.py runserver"
